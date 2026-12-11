@@ -15,6 +15,6 @@
 ![Azure](https://img.shields.io/badge/Azure-0089D6.svg?&style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 
-![Max's github stats](https://github-readme-stats.vercel.app/api?username=rinukkusu&show_icons=true)
+![Max's github stats](https://stats.bin-ary.de/api?username=rinukkusu&show_icons=true)
 
 </div>
