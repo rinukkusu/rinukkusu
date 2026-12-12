@@ -15,6 +15,13 @@
 ![Azure](https://img.shields.io/badge/Azure-0089D6.svg?&style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 
-![Max's github stats](https://stats.bin-ary.de/api?username=rinukkusu&show_icons=true)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://stats.bin-ary.de/api?username=rinukkusu&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight">
+  <img alt="Max's GitHub stats" src="https://stats.bin-ary.de/api?username=rinukkusu&show_icons=true&hide_border=true&rank_icon=github">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://stats.bin-ary.de/api/top-langs?username=rinukkusu&layout=compact&langs_count=8&hide_border=true&theme=tokyonight">
+  <img alt="Most used languages" src="https://stats.bin-ary.de/api/top-langs?username=rinukkusu&layout=compact&langs_count=8&hide_border=true">
+</picture>
 
 </div>
